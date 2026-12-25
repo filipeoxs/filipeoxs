@@ -10,7 +10,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [vpn_generator](https://github.com/filipeoxs/vpn_generator) | Self-service portal to create, check and download VPN profiles, with Active Directory lookup | Flask · LDAP · Selenium · Docker |
-| [provisionamento-com-vagrant-e-ansible](https://github.com/filipeoxs/provisionamento-com-vagrant-e-ansible) | Reproducible labs for Zabbix, Nginx, Jenkins, Docker and Matomo | Vagrant · Ansible · Shell |
+| [provisionamento-com-vagrant-e-ansible](https://github.com/filipeoxs/provisionamento-com-vagrant-e-ansible) | Vagrant labs for an Ansible control node, Zabbix, Nginx and Matomo | Vagrant · Ansible · Shell |
 
 ## Toolbox
 
